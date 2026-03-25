@@ -104,8 +104,8 @@ public class RobotGameGUI extends JFrame {
     private void loadImages() {
         try {
             // Загружаем изображения из папки src
-            robotImg = ImageIO.read(new File("src/robot.png"));
-            appleImg = ImageIO.read(new File("src/apple.png"));
+            robotImg = ImageIO.read(new File("images/robot.png"));
+            appleImg = ImageIO.read(new File("images/apple.png"));
             System.out.println("Изображения успешно загружены");
         } catch (IOException e) {
             System.err.println("Ошибка загрузки изображений: " + e.getMessage());
